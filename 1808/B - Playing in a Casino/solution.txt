@@ -1,0 +1,18 @@
+t = int(input())
+for _ in range(t) : 
+    n,m = map(int,input().split()) 
+    col = [] 
+    for _ in range(m) : 
+        col.append([]) 
+    for _ in range(n) : 
+        row = list(map(int,input().split()))    
+        for k in range(m) : 
+            col[k].append(row[k]) 
+ 
+    ans = 0 
+    for k in range(m) : 
+        val = col[k]
+        val.sort() 
+        for i in range(n) : 
+            ans += val[i] * i - val[i] * (n-i-1)
+    print(ans) 
