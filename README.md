@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 16 | 8 |
+| 17 | 8 |
 
 ---
 
@@ -17,8 +17,8 @@
 - [brute force](#brute-force) (1)
 - [greedy](#greedy) (1)
 - [implementation](#implementation) (13)
-- [math](#math) (1)
-- [sortings](#sortings) (2)
+- [math](#math) (2)
+- [sortings](#sortings) (3)
 - [strings](#strings) (3)
 
 ---
@@ -70,6 +70,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 200B | [Drinks](https://codeforces.com/contest/200/problem/B) | 800 | [PyPy 3-64](https://github.com/jihyoshim/CODING/blob/HEAD/200/B%20-%20Drinks/solution.txt) |
+| 1808B | [Playing in a Casino](https://codeforces.com/contest/1808/problem/B) | 1200 | [PyPy 3-64](https://github.com/jihyoshim/CODING/blob/HEAD/1808/B%20-%20Playing%20in%20a%20Casino/solution.txt) |
 
 ### sortings
 
@@ -77,6 +78,7 @@
 |---|---------|------------|----------|
 | 37A | [Towers](https://codeforces.com/contest/37/problem/A) | 1000 | [PyPy 3-64](https://github.com/jihyoshim/CODING/blob/HEAD/37/A%20-%20Towers/solution.txt) |
 | 1353B | [Two Arrays And Swaps](https://codeforces.com/contest/1353/problem/B) | 800 | [PyPy 3-64](https://github.com/jihyoshim/CODING/blob/HEAD/1353/B%20-%20Two%20Arrays%20And%20Swaps/solution.txt) |
+| 1808B | [Playing in a Casino](https://codeforces.com/contest/1808/problem/B) | 1200 | [PyPy 3-64](https://github.com/jihyoshim/CODING/blob/HEAD/1808/B%20-%20Playing%20in%20a%20Casino/solution.txt) |
 
 ### strings
 
